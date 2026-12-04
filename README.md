@@ -162,3 +162,5 @@ Use the same method for ECX and other CPUID register values that require an unsi
 
 - `Check-CPUVuln.ps1`: Performs the CPU feature check.
 - `README.md`: Provides requirements, instructions, and troubleshooting information.
+
+version 1.1
